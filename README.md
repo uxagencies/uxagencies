@@ -1,6 +1,6 @@
 # UX Agencies
 
-**Find the right UX studio in Europe — vetted, not paid for.** A curated directory of 340+ user-experience and product-design agencies across 17 European cities, organised by city and specialism so you can shortlist in minutes instead of weeks.
+**Find the right UX studio in Europe — vetted, not paid for.** A curated directory of 300+ user-experience and product-design agencies across 15+ European cities, organised by city and specialism so you can shortlist in minutes instead of weeks.
 
 → **[uxagencies.com](https://uxagencies.com)**
 
